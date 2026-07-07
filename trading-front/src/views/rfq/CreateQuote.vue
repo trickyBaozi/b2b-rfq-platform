@@ -228,5 +228,5 @@ async function handleSubmit() {
 </script>
 
 <style scoped>
-.page { max-width: 1000px; }
+.page { width: 100%; }
 </style>
