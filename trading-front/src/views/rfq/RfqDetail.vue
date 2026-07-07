@@ -267,26 +267,31 @@ onMounted(loadData)
 </script>
 
 <style scoped>
-.page { max-width: 1200px; }
+.page { width: 100%; }
 .card-header { display: flex; justify-content: space-between; align-items: center; }
 
 .attachment-list { display: flex; flex-direction: column; gap: 8px; }
 .attachment-item {
   display: flex; align-items: center; gap: 14px;
-  padding: 12px 16px; background: #fafbfc;
-  border-radius: 8px; border: 1px solid #e8eaed;
-  transition: box-shadow 0.2s;
+  padding: 12px 16px;
+  background: var(--el-fill-color-light);
+  border-radius: 8px;
+  border: 1px solid var(--el-border-color-light);
+  transition: box-shadow 0.2s, background 0.3s, border-color 0.3s;
 }
-.attachment-item:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+.attachment-item:hover { box-shadow: 0 2px 8px var(--el-box-shadow-light); }
 .att-icon {
   width: 44px; height: 44px; display: flex; align-items: center; justify-content: center;
-  background: #f0f2f5; border-radius: 8px; flex-shrink: 0;
+  background: var(--el-fill-color);
+  border-radius: 8px; flex-shrink: 0;
+  transition: background 0.3s;
 }
 .att-info { flex: 1; min-width: 0; }
 .att-name {
-  display: block; font-weight: 500; font-size: 14px; color: #303133;
+  display: block; font-weight: 500; font-size: 14px;
+  color: var(--el-text-color-primary);
   overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
-.att-size { font-size: 12px; color: #909399; margin-top: 2px; }
+.att-size { font-size: 12px; color: var(--el-text-color-secondary); margin-top: 2px; }
 .att-actions { display: flex; gap: 6px; flex-shrink: 0; }
 </style>

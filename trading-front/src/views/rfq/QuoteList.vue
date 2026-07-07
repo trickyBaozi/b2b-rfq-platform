@@ -69,6 +69,6 @@ onMounted(async () => {
 </script>
 
 <style scoped>
-.page { max-width: 1400px; }
+.page { width: 100%; }
 .card-header { display: flex; justify-content: space-between; align-items: center; }
 </style>
