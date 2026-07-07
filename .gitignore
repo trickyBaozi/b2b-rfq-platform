@@ -1,0 +1,28 @@
+# ====== Java / Maven ======
+target/
+*.class
+*.jar
+*.war
+*.log
+
+# ====== Node / Vue ======
+node_modules/
+dist/
+.vite/
+
+# ====== IDE ======
+.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# ====== OS ======
+.DS_Store
+Thumbs.db
+
+# ====== Uploads ======
+uploads/
+
+# ====== Env ======
+*.env.local

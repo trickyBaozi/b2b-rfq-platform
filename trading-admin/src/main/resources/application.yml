@@ -1,0 +1,45 @@
+server:
+  port: 8080
+
+spring:
+  profiles:
+    active: dev
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: Asia/Shanghai
+    default-property-inclusion: non_null
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 100MB
+
+mybatis-plus:
+  mapper-locations: classpath:mapper/**/*.xml
+  type-aliases-package: com.trading.entity
+  global-config:
+    db-config:
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+  configuration:
+    map-underscore-to-camel-case: true
+
+jwt:
+  secret: dGhpc0lzQVZlcnlMb25nU2VjcmV0S2V5Rm9yQjJCUGxhdGZvcm1KV1RTaWduaW5n
+  expiration: 86400000
+
+file:
+  upload:
+    path: f:/claude/bTowB/trading-platform/trading-admin/uploads
+    allowed-extensions: jpg,jpeg,png,gif,pdf,doc,docx,xls,xlsx,zip
+    max-size: 20971520
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+logging:
+  level:
+    com.trading: DEBUG
